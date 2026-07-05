@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Axus Studio — Design que vende</title>
+  <meta name="description" content="Web design, banners, criativos e identidade visual com acabamento autoral. Presença digital premium para marcas que querem vender melhor." />
+  <meta name="whatsapp" content="5500000000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,300;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,900;1,9..144,300;1,9..144,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style2.css" />
+</head>
+<body>
+
+  <!-- Water ripple canvas -->
+  <canvas id="ripple" aria-hidden="true"></canvas>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ======= NAV ======= -->
+  <header id="nav">
+    <div class="nav-wrap">
+      <a href="#" class="logo" id="logo-link">Axus<sup>®</sup></a>
+      <nav aria-label="Menu principal">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#servicos" id="nl-1">Serviços</a></li>
+          <li><a href="#processo" id="nl-2">Processo</a></li>
+          <li><a href="#planos" id="nl-3">Planos</a></li>
+          <li><a href="#faq" id="nl-4">FAQ</a></li>
+        </ul>
+      </nav>
+      <a href="#contato" class="btn-glass nav-cta" id="nav-cta-btn">Falar agora →</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ======= HERO ======= -->
+  <section id="hero" aria-label="Apresentação">
+    <div class="hero-inner">
+
+      <div class="hero-top">
+        <span class="tag" id="hero-tag">— Studio de Design Digital</span>
+        <div class="hero-pill glass-pill" id="hero-pill">
+          <span class="pill-dot"></span>
+          Disponível para novos projetos
+        </div>
+      </div>
+
+      <h1 class="display" id="hero-title">
+        <em>Design</em> que<br />
+        faz sua marca<br />
+        <span class="stroke-text">parecer séria.</span>
+      </h1>
+
+      <div class="hero-bottom">
+        <p class="hero-sub" id="hero-sub">
+          Sites, banners, criativos e identidade visual
+          com acabamento autoral. Presença premium para
+          quem vende de verdade.
+        </p>
+        <div class="hero-actions">
+          <button class="btn-primary" data-cta-general id="hero-cta-1">Ver projetos</button>
+          <button class="btn-ghost" id="hero-cta-2" onclick="document.querySelector('#planos').scrollIntoView({behavior:'smooth'})">Planos →</button>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Floating glass cards -->
+    <div class="hero-float" aria-hidden="true">
+      <div class="float-card glass-card fc-1">
+        <span class="fc-label">Plano Profissional</span>
+        <span class="fc-val">R$ 1.200</span>
+      </div>
+      <div class="float-card glass-card fc-2">
+        <span class="fc-label">Entrega</span>
+        <span class="fc-val">7–10 dias</span>
+      </div>
+      <div class="float-card glass-card fc-3">
+        <span class="fc-label">Projetos</span>
+        <span class="fc-val">80+</span>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======= MARQUEE ======= -->
+  <div class="marquee-wrap" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Web Design</span><span class="sep">✦</span>
+      <span>Landing Pages</span><span class="sep">✦</span>
+      <span>Banners</span><span class="sep">✦</span>
+      <span>Criativos</span><span class="sep">✦</span>
+      <span>Identidade Visual</span><span class="sep">✦</span>
+      <span>Artes Digitais</span><span class="sep">✦</span>
+      <span>Web Design</span><span class="sep">✦</span>
+      <span>Landing Pages</span><span class="sep">✦</span>
+      <span>Banners</span><span class="sep">✦</span>
+      <span>Criativos</span><span class="sep">✦</span>
+      <span>Identidade Visual</span><span class="sep">✦</span>
+      <span>Artes Digitais</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ======= SERVIÇOS ======= -->
+  <section id="servicos" aria-labelledby="srv-title">
+    <div class="section-wrap">
+      <div class="section-head">
+        <p class="section-label" id="srv-label">O que eu faço</p>
+        <h2 class="section-title" id="srv-title">
+          Mais que<br /><em>web design</em>
+        </h2>
+      </div>
+
+      <div class="srv-grid">
+
+        <article class="srv-card glass-card ripple-el" id="srv-web" tabindex="0">
+          <div class="srv-num">01</div>
+          <div class="srv-body">
+            <h3>Web Design</h3>
+            <p>Sites institucionais e landing pages com estrutura pensada para converter. Design exclusivo, copy estratégico e foco em credibilidade.</p>
+            <ul>
+              <li>Layout autoral e exclusivo</li>
+              <li>Responsivo para todos os dispositivos</li>
+              <li>Copy e estrutura de vendas</li>
+            </ul>
+            <p class="srv-note">⚠ Planos base não incluem venda direta (e-commerce). Consulte.</p>
+          </div>
+          <div class="srv-icon">🖥</div>
+        </article>
+
+        <article class="srv-card glass-card ripple-el" id="srv-banner" tabindex="0">
+          <div class="srv-num">02</div>
+          <div class="srv-body">
+            <h3>Banners & Artes</h3>
+            <p>Posts, stories, banners e artes para redes sociais e campanhas. Identidade visual aplicada com acabamento que se destaca no feed.</p>
+            <ul>
+              <li>Posts e Stories para Instagram</li>
+              <li>Artes para campanhas e promoções</li>
+              <li>Capas, thumbnails e muito mais</li>
+            </ul>
+            <p class="srv-note">💬 Pacotes variados — valores sob consulta.</p>
+          </div>
+          <div class="srv-icon">🎨</div>
+        </article>
+
+        <article class="srv-card glass-card ripple-el" id="srv-criativo" tabindex="0">
+          <div class="srv-num">03</div>
+          <div class="srv-body">
+            <h3>Criativos para Tráfego</h3>
+            <p>Peças para anúncios que param o scroll e levam ao clique. Formato, copy e visual pensados para performance em Meta Ads e Google.</p>
+            <ul>
+              <li>Criativos para Meta Ads</li>
+              <li>Variações A/B para testes</li>
+              <li>Copy persuasivo incluso</li>
+            </ul>
+            <p class="srv-note">💬 Valores conforme volume e formato.</p>
+          </div>
+          <div class="srv-icon">⚡</div>
+        </article>
+
+        <article class="srv-card glass-card ripple-el" id="srv-id" tabindex="0">
+          <div class="srv-num">04</div>
+          <div class="srv-body">
+            <h3>Identidade Visual</h3>
+            <p>Da logo à paleta, da tipografia ao tom visual. Base estética com coerência e personalidade forte para sua marca se destacar em qualquer mídia.</p>
+            <ul>
+              <li>Logo e variações</li>
+              <li>Paleta e tipografia da marca</li>
+              <li>Manual de identidade</li>
+            </ul>
+            <p class="srv-note">💬 Escopo definido em conversa.</p>
+          </div>
+          <div class="srv-icon">💎</div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= STATEMENT ======= -->
+  <section id="statement" aria-label="Proposta de valor">
+    <div class="statement-inner">
+      <blockquote class="statement-text" id="statement-quote">
+        "Seu negócio pode ser<br />pequeno hoje.<br />
+        <em>Sua presença digital<br />não precisa parecer."</em>
+      </blockquote>
+      <div class="statement-meta">
+        <span>Axus Studio</span>
+        <span>Design que vende</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= PROCESSO ======= -->
+  <section id="processo" aria-labelledby="proc-title">
+    <div class="section-wrap">
+      <div class="section-head">
+        <p class="section-label" id="proc-label">Como funciona</p>
+        <h2 class="section-title" id="proc-title">
+          Simples.<br /><em>Sem burocracia.</em>
+        </h2>
+      </div>
+
+      <div class="proc-list">
+        <div class="proc-item" id="proc-1">
+          <div class="proc-num">01</div>
+          <div class="proc-content">
+            <h3>Você envia o que precisa mostrar</h3>
+            <p>Objetivo, referências, serviços e as informações da sua marca.</p>
+          </div>
+        </div>
+        <div class="proc-divider" aria-hidden="true"></div>
+        <div class="proc-item" id="proc-2">
+          <div class="proc-num">02</div>
+          <div class="proc-content">
+            <h3>Estruturamos sua presença digital</h3>
+            <p>Design, copy e direção visual focados no seu momento atual.</p>
+          </div>
+        </div>
+        <div class="proc-divider" aria-hidden="true"></div>
+        <div class="proc-item" id="proc-3">
+          <div class="proc-num">03</div>
+          <div class="proc-content">
+            <h3>Você recebe pronto para impressionar</h3>
+            <p>Entrega refinada, clara e preparada para gerar confiança desde o primeiro segundo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="proc-info glass-card" id="proc-info">
+        <div class="proc-info-item">
+          <span class="pii-val">5–10</span>
+          <span class="pii-label">dias úteis de entrega</span>
+        </div>
+        <div class="proc-divider-v" aria-hidden="true"></div>
+        <div class="proc-info-item">
+          <span class="pii-val">50/50</span>
+          <span class="pii-label">entrada + entrega</span>
+        </div>
+        <div class="proc-divider-v" aria-hidden="true"></div>
+        <div class="proc-info-item">
+          <span class="pii-val">100%</span>
+          <span class="pii-label">comunicação direta</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= PLANOS ======= -->
+  <section id="planos" aria-labelledby="plan-title">
+    <div class="section-wrap">
+      <div class="section-head">
+        <p class="section-label" id="plan-label">Planos e valores</p>
+        <h2 class="section-title" id="plan-title">
+          Transparente<br /><em>desde o início.</em>
+        </h2>
+        <p class="section-sub" id="plan-sub">
+          Valores base para sites. Serviços menores e maiores
+          são acordados conforme o escopo do projeto.
+        </p>
+      </div>
+
+      <div class="plans-grid">
+
+        <!-- Essencial -->
+        <div class="plan-card glass-card ripple-el" id="plan-essencial">
+          <div class="plan-top">
+            <h3 class="plan-name">Essencial</h3>
+            <div class="plan-price"><span>R$</span>800</div>
+            <p class="plan-note-price">preço base · sites</p>
+          </div>
+          <p class="plan-desc">Para sair do improviso e apresentar seu negócio com clareza desde o primeiro contato.</p>
+          <ul class="plan-list">
+            <li class="ok">Site institucional de 1 página</li>
+            <li class="ok">Botão WhatsApp integrado</li>
+            <li class="ok">Layout limpo e profissional</li>
+            <li class="ok">Responsivo para mobile</li>
+            <li class="ok">Entrega em 5–7 dias úteis</li>
+            <li class="no">Catálogo de produtos</li>
+            <li class="no">Venda direta pelo site</li>
+          </ul>
+          <button class="plan-btn btn-ghost-dark" data-plan-cta="Essencial" id="cta-ess">Solicitar →</button>
+        </div>
+
+        <!-- Profissional -->
+        <div class="plan-card glass-card plan-featured ripple-el" id="plan-prof">
+          <div class="plan-badge">Mais escolhido</div>
+          <div class="plan-top">
+            <h3 class="plan-name">Profissional</h3>
+            <div class="plan-price"><span>R$</span>1.200</div>
+            <p class="plan-note-price">preço base · sites</p>
+          </div>
+          <p class="plan-desc">Design autoral, catálogo e apresentação mais preparada para vender via WhatsApp.</p>
+          <ul class="plan-list">
+            <li class="ok">Site institucional completo</li>
+            <li class="ok">Design personalizado e exclusivo</li>
+            <li class="ok">Catálogo de produtos/serviços</li>
+            <li class="ok">Estrutura preparada para vender</li>
+            <li class="ok">Botão WhatsApp integrado</li>
+            <li class="ok">Responsivo para mobile</li>
+            <li class="ok">Entrega em 7–10 dias úteis</li>
+            <li class="no">Venda direta (e-commerce)</li>
+          </ul>
+          <button class="plan-btn btn-primary" data-plan-cta="Profissional" id="cta-prof">Solicitar →</button>
+        </div>
+
+        <!-- Completo -->
+        <div class="plan-card glass-card ripple-el" id="plan-comp">
+          <div class="plan-top">
+            <h3 class="plan-name">Completo</h3>
+            <div class="plan-price"><span>R$</span>1.800</div>
+            <p class="plan-note-price">preço base · sites</p>
+          </div>
+          <p class="plan-desc">Presença mais robusta, suporte inicial e proposta comercial mais forte.</p>
+          <ul class="plan-list">
+            <li class="ok">Site institucional completo</li>
+            <li class="ok">Design premium personalizado</li>
+            <li class="ok">Catálogo de produtos/serviços</li>
+            <li class="ok">Estrutura para vendas + suporte</li>
+            <li class="ok">Revisões incluídas</li>
+            <li class="ok">Entrega em até 10 dias úteis</li>
+            <li class="no">Venda direta (e-commerce)</li>
+          </ul>
+          <button class="plan-btn btn-ghost-dark" data-plan-cta="Completo" id="cta-comp">Solicitar →</button>
+        </div>
+
+      </div>
+
+      <!-- Custom callout -->
+      <div class="custom-callout glass-card" id="custom-callout">
+        <div>
+          <h3>Não encontrou o que precisa?</h3>
+          <p>Banners, artes, criativos, identidade visual — valores definidos conforme o escopo. Serviços menores e maiores existem por acordo direto.</p>
+        </div>
+        <button class="btn-primary" data-cta-custom id="cta-custom">Falar sobre projeto →</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======= FAQ ======= -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="section-wrap">
+      <div class="section-head">
+        <p class="section-label" id="faq-label">Dúvidas</p>
+        <h2 class="section-title" id="faq-title">
+          Antes de<br /><em>fechar.</em>
+        </h2>
+      </div>
+
+      <div class="faq-list" role="list">
+
+        <div class="faq-item" id="faq-1" role="listitem">
+          <button class="faq-q" aria-expanded="false" id="faq-q-1">
+            <span>Em quanto tempo recebo o projeto?</span>
+            <div class="faq-ico" aria-hidden="true"></div>
+          </button>
+          <div class="faq-a" id="faq-a-1"><p>Em média, 5 a 10 dias úteis após o envio das informações do projeto.</p></div>
+        </div>
+
+        <div class="faq-item" id="faq-2" role="listitem">
+          <button class="faq-q" aria-expanded="false" id="faq-q-2">
+            <span>Como o pagamento é dividido?</span>
+            <div class="faq-ico" aria-hidden="true"></div>
+          </button>
+          <div class="faq-a" id="faq-a-2"><p>50% na entrada para iniciar o projeto, 50% na entrega final.</p></div>
+        </div>
+
+        <div class="faq-item" id="faq-3" role="listitem">
+          <button class="faq-q" aria-expanded="false" id="faq-q-3">
+            <span>Os planos incluem venda direta pelo site?</span>
+            <div class="faq-ico" aria-hidden="true"></div>
+          </button>
+          <div class="faq-a" id="faq-a-3"><p>Não por padrão. Os planos são voltados para apresentar sua marca e direcionar para WhatsApp. E-commerce é tratado como projeto personalizado — conversamos sobre o valor.</p></div>
+        </div>
+
+        <div class="faq-item" id="faq-4" role="listitem">
+          <button class="faq-q" aria-expanded="false" id="faq-q-4">
+            <span>Além de sites, faz outros serviços?</span>
+            <div class="faq-ico" aria-hidden="true"></div>
+          </button>
+          <div class="faq-a" id="faq-a-4"><p>Sim. Banners, artes, criativos para anúncios, identidade visual e outros projetos de design — valores acordados conforme o escopo de cada projeto.</p></div>
+        </div>
+
+        <div class="faq-item" id="faq-5" role="listitem">
+          <button class="faq-q" aria-expanded="false" id="faq-q-5">
+            <span>Posso ajustar o projeto no meio do caminho?</span>
+            <div class="faq-ico" aria-hidden="true"></div>
+          </button>
+          <div class="faq-a" id="faq-a-5"><p>Sim. O processo tem comunicação próxima e objetiva para nada travar. Ajustes dentro do escopo são tratados com clareza durante o desenvolvimento.</p></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= CTA FINAL ======= -->
+  <section id="contato" aria-label="Contato final">
+    <div class="cta-wrap">
+      <div class="cta-inner glass-card" id="cta-box">
+        <p class="cta-tag">— Vamos começar</p>
+        <h2 class="cta-title" id="cta-title">
+          Sua marca já pode<br />
+          <em>parecer séria</em><br />
+          desde hoje.
+        </h2>
+        <p class="cta-sub" id="cta-sub">
+          Me chame para alinhar proposta, momento e o serviço ideal.
+          Comunicação direta, sem burocracia.
+        </p>
+        <div class="cta-actions">
+          <button class="btn-primary btn-lg" data-cta-general id="cta-wa">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.126 1.533 5.87L.063 23.496a.5.5 0 00.624.625l5.636-1.475A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.6a9.579 9.579 0 01-4.878-1.333l-.35-.207-3.648.957.974-3.56-.228-.367A9.567 9.567 0 012.4 12C2.4 6.698 6.698 2.4 12 2.4S21.6 6.698 21.6 12 17.302 21.6 12 21.6z"/></svg>
+            Falar no WhatsApp
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer id="footer">
+    <div class="footer-wrap">
+      <div class="footer-left">
+        <span class="footer-logo">Axus<sup>®</sup></span>
+        <p>Design digital premium.<br />Feito com intenção.</p>
+      </div>
+      <nav aria-label="Links do rodapé">
+        <ul class="footer-links">
+          <li><a href="#servicos" id="fl-1">Serviços</a></li>
+          <li><a href="#planos" id="fl-2">Planos</a></li>
+          <li><a href="#faq" id="fl-3">FAQ</a></li>
+          <li><a href="#contato" id="fl-4">Contato</a></li>
+        </ul>
+      </nav>
+      <div class="footer-social">
+        <a href="https://instagram.com/" target="_blank" rel="noopener" class="soc-link" id="soc-ig" aria-label="Instagram">Ig ↗</a>
+        <a href="https://wa.me/5500000000000" target="_blank" rel="noopener" class="soc-link" id="soc-wa" aria-label="WhatsApp">Wa ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Axus Studio — Todos os direitos reservados.</p>
+      <p>Design & Dev by Axus Studio</p>
+    </div>
+  </footer>
+
+  <!-- Floating WA -->
+  <a href="https://wa.me/5500000000000" class="wa-float" target="_blank" rel="noopener" id="wa-float" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.125.558 4.126 1.533 5.87L.063 23.496a.5.5 0 00.624.625l5.636-1.475A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.6a9.579 9.579 0 01-4.878-1.333l-.35-.207-3.648.957.974-3.56-.228-.367A9.567 9.567 0 012.4 12C2.4 6.698 6.698 2.4 12 2.4S21.6 6.698 21.6 12 17.302 21.6 12 21.6z"/></svg>
+  </a>
+
+  <script src="script2.js"></script>
+</body>
+</html>
